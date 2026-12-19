@@ -4,9 +4,6 @@ Log otomatis untuk menjaga GitHub contribution graph tetap aktif.
 
 | Date (UTC) | Day | Time | Commits | Note |
 |------------|-----|------|---------|------|
-|------------|-----|------|---------|------|
-| Date (UTC) | Day | Time | Commits | Note |
-|------------|-----|------|---------|------|
 | Date (UTC) | Day | Time | Commits | Note |
 |------------|-----|------|---------|------|
 | Date (UTC) | Day | Time | Commits | Note |
